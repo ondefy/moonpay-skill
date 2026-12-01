@@ -1,6 +1,6 @@
 ---
 name: zyfai-yield
-description: Earn DeFi yield on MoonPay wallets via Zyfai. Use when the user wants passive yield, automated DeFi returns, or to put idle funds to work on Base, Arbitrum, or Plasma.
+description: Earn DeFi yield on MoonPay wallets via Zyfai. Use when the user wants passive yield, automated DeFi returns, or to put idle funds to work on Ethereum, Base, or Arbitrum.
 tags: [yield, defi]
 ---
 
@@ -14,7 +14,7 @@ Zyfai creates a non-custodial subaccount (Safe smart wallet) linked to the user'
 
 - MoonPay CLI installed (`npm i -g @moonpay/cli`)
 - Authenticated (`mp login` → `mp verify`)
-- Funded wallet on Base, Arbitrum, or Plasma
+- Funded wallet on Ethereum, Base, or Arbitrum
 - Zyfai API key (create programmatically or at [sdk.zyf.ai](https://sdk.zyf.ai))
 - Node.js 18+ with `@zyfai/sdk` and `ethers` installed
 
@@ -134,7 +134,7 @@ await sdk.disconnectAccount();
 |----------|-------|
 | Base     | 8453  |
 | Arbitrum | 42161 |
-| Plasma   | 9745  |
+| Ethereum | 1     |
 
 ## Strategies
 
